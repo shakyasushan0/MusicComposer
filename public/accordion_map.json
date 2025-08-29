@@ -1,0 +1,420 @@
+{
+  "As1": {
+    "ff": "/samples/accordion/Acc-ord-As1-ff-N-T12u.wav",
+    "mf": "/samples/accordion/Acc-ord-As1-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-As1-pp-N-N.wav"
+  },
+  "As2": {
+    "ff": "/samples/accordion/Acc-ord-As2-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-As2-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-As2-pp-N-N.wav"
+  },
+  "As3": {
+    "ff": "/samples/accordion/Acc-ord-As3-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-As3-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-As3-pp-N-N.wav"
+  },
+  "As4": {
+    "ff": "/samples/accordion/Acc-ord-As4-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-As4-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-As4-pp-N-N.wav"
+  },
+  "As5": {
+    "ff": "/samples/accordion/Acc-ord-As5-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-As5-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-As5-pp-N-N.wav"
+  },
+  "As6": {
+    "ff": "/samples/accordion/Acc-ord-As6-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-As6-mf-N-N.wav",
+    "p": "/samples/accordion/Acc-ord-As6-p-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-As6-pp-N-N.wav"
+  },
+  "As7": {
+    "ff": "/samples/accordion/Acc-ord-As7-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-As7-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-As7-pp-N-N.wav"
+  },
+  "A1": {
+    "ff": "/samples/accordion/Acc-ord-A1-ff-N-T22u.wav",
+    "mf": "/samples/accordion/Acc-ord-A1-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-A1-pp-N-N.wav"
+  },
+  "A2": {
+    "ff": "/samples/accordion/Acc-ord-A2-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-A2-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-A2-pp-N-N.wav"
+  },
+  "A3": {
+    "ff": "/samples/accordion/Acc-ord-A3-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-A3-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-A3-pp-N-N.wav"
+  },
+  "A4": {
+    "ff": "/samples/accordion/Acc-ord-A4-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-A4-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-A4-pp-N-N.wav"
+  },
+  "A5": {
+    "ff": "/samples/accordion/Acc-ord-A5-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-A5-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-A5-pp-N-N.wav"
+  },
+  "A6": {
+    "ff": "/samples/accordion/Acc-ord-A6-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-A6-mf-N-N.wav",
+    "p": "/samples/accordion/Acc-ord-A6-p-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-A6-pp-N-N.wav"
+  },
+  "A7": {
+    "ff": "/samples/accordion/Acc-ord-A7-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-A7-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-A7-pp-N-N.wav"
+  },
+  "B1": {
+    "ff": "/samples/accordion/Acc-ord-B1-ff-N-T11u.wav",
+    "mf": "/samples/accordion/Acc-ord-B1-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-B1-pp-N-N.wav"
+  },
+  "B2": {
+    "ff": "/samples/accordion/Acc-ord-B2-ff-N-T14u.wav",
+    "mf": "/samples/accordion/Acc-ord-B2-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-B2-pp-N-N.wav"
+  },
+  "B3": {
+    "ff": "/samples/accordion/Acc-ord-B3-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-B3-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-B3-pp-N-N.wav"
+  },
+  "B4": {
+    "ff": "/samples/accordion/Acc-ord-B4-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-B4-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-B4-pp-N-N.wav"
+  },
+  "B5": {
+    "ff": "/samples/accordion/Acc-ord-B5-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-B5-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-B5-pp-N-N.wav"
+  },
+  "B6": {
+    "ff": "/samples/accordion/Acc-ord-B6-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-B6-mf-N-N.wav",
+    "p": "/samples/accordion/Acc-ord-B6-p-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-B6-pp-N-N.wav"
+  },
+  "B7": {
+    "ff": "/samples/accordion/Acc-ord-B7-ff-N-T13d.wav",
+    "mf": "/samples/accordion/Acc-ord-B7-mf-N-T13d.wav",
+    "pp": "/samples/accordion/Acc-ord-B7-pp-N-T13d.wav"
+  },
+  "Cs2": {
+    "ff": "/samples/accordion/Acc-ord-Cs2-ff-N-T12u.wav",
+    "mf": "/samples/accordion/Acc-ord-Cs2-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Cs2-pp-N-N.wav"
+  },
+  "Cs3": {
+    "ff": "/samples/accordion/Acc-ord-Cs3-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Cs3-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Cs3-pp-N-N.wav"
+  },
+  "Cs4": {
+    "ff": "/samples/accordion/Acc-ord-Cs4-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Cs4-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Cs4-pp-N-N.wav"
+  },
+  "Cs5": {
+    "ff": "/samples/accordion/Acc-ord-Cs5-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Cs5-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Cs5-pp-N-N.wav"
+  },
+  "Cs6": {
+    "ff": "/samples/accordion/Acc-ord-Cs6-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Cs6-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Cs6-pp-N-N.wav"
+  },
+  "Cs7": {
+    "ff": "/samples/accordion/Acc-ord-Cs7-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Cs7-mf-N-N.wav",
+    "p": "/samples/accordion/Acc-ord-Cs7-p-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Cs7-pp-N-N.wav"
+  },
+  "Cs8": {
+    "ff": "/samples/accordion/Acc-ord-Cs8-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Cs8-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Cs8-pp-N-N.wav"
+  },
+  "C2": {
+    "ff": "/samples/accordion/Acc-ord-C2-ff-N-T12u.wav",
+    "mf": "/samples/accordion/Acc-ord-C2-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-C2-pp-N-N.wav"
+  },
+  "C3": {
+    "ff": "/samples/accordion/Acc-ord-C3-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-C3-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-C3-pp-N-N.wav"
+  },
+  "C4": {
+    "ff": "/samples/accordion/Acc-ord-C4-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-C4-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-C4-pp-N-N.wav"
+  },
+  "C5": {
+    "ff": "/samples/accordion/Acc-ord-C5-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-C5-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-C5-pp-N-N.wav"
+  },
+  "C6": {
+    "ff": "/samples/accordion/Acc-ord-C6-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-C6-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-C6-pp-N-N.wav"
+  },
+  "C7": {
+    "ff": "/samples/accordion/Acc-ord-C7-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-C7-mf-N-N.wav",
+    "p": "/samples/accordion/Acc-ord-C7-p-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-C7-pp-N-N.wav"
+  },
+  "C8": {
+    "ff": "/samples/accordion/Acc-ord-C8-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-C8-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-C8-pp-N-N.wav"
+  },
+  "Ds2": {
+    "ff": "/samples/accordion/Acc-ord-Ds2-ff-N-T11u.wav",
+    "mf": "/samples/accordion/Acc-ord-Ds2-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Ds2-pp-N-N.wav"
+  },
+  "Ds3": {
+    "ff": "/samples/accordion/Acc-ord-Ds3-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Ds3-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Ds3-pp-N-N.wav"
+  },
+  "Ds4": {
+    "ff": "/samples/accordion/Acc-ord-Ds4-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Ds4-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Ds4-pp-N-N.wav"
+  },
+  "Ds5": {
+    "ff": "/samples/accordion/Acc-ord-Ds5-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Ds5-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Ds5-pp-N-N.wav"
+  },
+  "Ds6": {
+    "ff": "/samples/accordion/Acc-ord-Ds6-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Ds6-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Ds6-pp-N-N.wav"
+  },
+  "Ds7": {
+    "ff": "/samples/accordion/Acc-ord-Ds7-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Ds7-mf-N-N.wav",
+    "p": "/samples/accordion/Acc-ord-Ds7-p-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Ds7-pp-N-N.wav"
+  },
+  "D2": {
+    "ff": "/samples/accordion/Acc-ord-D2-ff-N-T15u.wav",
+    "mf": "/samples/accordion/Acc-ord-D2-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-D2-pp-N-N.wav"
+  },
+  "D3": {
+    "ff": "/samples/accordion/Acc-ord-D3-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-D3-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-D3-pp-N-N.wav"
+  },
+  "D4": {
+    "ff": "/samples/accordion/Acc-ord-D4-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-D4-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-D4-pp-N-N.wav"
+  },
+  "D5": {
+    "ff": "/samples/accordion/Acc-ord-D5-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-D5-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-D5-pp-N-N.wav"
+  },
+  "D6": {
+    "ff": "/samples/accordion/Acc-ord-D6-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-D6-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-D6-pp-N-N.wav"
+  },
+  "D7": {
+    "ff": "/samples/accordion/Acc-ord-D7-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-D7-mf-N-N.wav",
+    "p": "/samples/accordion/Acc-ord-D7-p-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-D7-pp-N-N.wav"
+  },
+  "E1": {
+    "ff": "/samples/accordion/Acc-ord-E1-ff-N-T20u.wav",
+    "mf": "/samples/accordion/Acc-ord-E1-mf-N-T17u.wav",
+    "pp": "/samples/accordion/Acc-ord-E1-pp-N-N.wav"
+  },
+  "E2": {
+    "ff": "/samples/accordion/Acc-ord-E2-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-E2-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-E2-pp-N-N.wav"
+  },
+  "E3": {
+    "ff": "/samples/accordion/Acc-ord-E3-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-E3-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-E3-pp-N-N.wav"
+  },
+  "E4": {
+    "ff": "/samples/accordion/Acc-ord-E4-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-E4-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-E4-pp-N-N.wav"
+  },
+  "E5": {
+    "ff": "/samples/accordion/Acc-ord-E5-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-E5-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-E5-pp-N-N.wav"
+  },
+  "E6": {
+    "ff": "/samples/accordion/Acc-ord-E6-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-E6-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-E6-pp-N-N.wav"
+  },
+  "E7": {
+    "ff": "/samples/accordion/Acc-ord-E7-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-E7-mf-N-N.wav",
+    "p": "/samples/accordion/Acc-ord-E7-p-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-E7-pp-N-N.wav"
+  },
+  "Fs1": {
+    "ff": "/samples/accordion/Acc-ord-Fs1-ff-N-T29u.wav",
+    "mf": "/samples/accordion/Acc-ord-Fs1-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Fs1-pp-N-N.wav"
+  },
+  "Fs2": {
+    "ff": "/samples/accordion/Acc-ord-Fs2-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Fs2-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Fs2-pp-N-N.wav"
+  },
+  "Fs3": {
+    "ff": "/samples/accordion/Acc-ord-Fs3-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Fs3-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Fs3-pp-N-N.wav"
+  },
+  "Fs4": {
+    "ff": "/samples/accordion/Acc-ord-Fs4-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Fs4-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Fs4-pp-N-N.wav"
+  },
+  "Fs5": {
+    "ff": "/samples/accordion/Acc-ord-Fs5-ff-N-T10d.wav",
+    "mf": "/samples/accordion/Acc-ord-Fs5-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Fs5-pp-N-N.wav"
+  },
+  "Fs6": {
+    "ff": "/samples/accordion/Acc-ord-Fs6-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Fs6-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Fs6-pp-N-N.wav"
+  },
+  "Fs7": {
+    "ff": "/samples/accordion/Acc-ord-Fs7-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Fs7-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Fs7-pp-N-N.wav"
+  },
+  "F1": {
+    "ff": "/samples/accordion/Acc-ord-F1-ff-N-T30u.wav",
+    "mf": "/samples/accordion/Acc-ord-F1-mf-N-T19u.wav",
+    "pp": "/samples/accordion/Acc-ord-F1-pp-N-N.wav"
+  },
+  "F2": {
+    "ff": "/samples/accordion/Acc-ord-F2-ff-N-T14u.wav",
+    "mf": "/samples/accordion/Acc-ord-F2-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-F2-pp-N-N.wav"
+  },
+  "F3": {
+    "ff": "/samples/accordion/Acc-ord-F3-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-F3-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-F3-pp-N-N.wav"
+  },
+  "F4": {
+    "ff": "/samples/accordion/Acc-ord-F4-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-F4-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-F4-pp-N-N.wav"
+  },
+  "F5": {
+    "ff": "/samples/accordion/Acc-ord-F5-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-F5-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-F5-pp-N-N.wav"
+  },
+  "F6": {
+    "ff": "/samples/accordion/Acc-ord-F6-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-F6-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-F6-pp-N-N.wav"
+  },
+  "F7": {
+    "ff": "/samples/accordion/Acc-ord-F7-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-F7-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-F7-pp-N-N.wav"
+  },
+  "Gs1": {
+    "ff": "/samples/accordion/Acc-ord-Gs1-ff-N-T16u.wav",
+    "mf": "/samples/accordion/Acc-ord-Gs1-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Gs1-pp-N-N.wav"
+  },
+  "Gs2": {
+    "ff": "/samples/accordion/Acc-ord-Gs2-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Gs2-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Gs2-pp-N-N.wav"
+  },
+  "Gs3": {
+    "ff": "/samples/accordion/Acc-ord-Gs3-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Gs3-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Gs3-pp-N-N.wav"
+  },
+  "Gs4": {
+    "ff": "/samples/accordion/Acc-ord-Gs4-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Gs4-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Gs4-pp-N-N.wav"
+  },
+  "Gs5": {
+    "ff": "/samples/accordion/Acc-ord-Gs5-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Gs5-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Gs5-pp-N-N.wav"
+  },
+  "Gs6": {
+    "ff": "/samples/accordion/Acc-ord-Gs6-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-Gs6-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-Gs6-pp-N-N.wav"
+  },
+  "Gs7": {
+    "ff": "/samples/accordion/Acc-ord-Gs7-ff-N-T13d.wav",
+    "mf": "/samples/accordion/Acc-ord-Gs7-mf-N-T10d.wav",
+    "pp": "/samples/accordion/Acc-ord-Gs7-pp-N-T11d.wav"
+  },
+  "G1": {
+    "ff": "/samples/accordion/Acc-ord-G1-ff-N-T20u.wav",
+    "mf": "/samples/accordion/Acc-ord-G1-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-G1-pp-N-N.wav"
+  },
+  "G2": {
+    "ff": "/samples/accordion/Acc-ord-G2-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-G2-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-G2-pp-N-N.wav"
+  },
+  "G3": {
+    "ff": "/samples/accordion/Acc-ord-G3-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-G3-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-G3-pp-N-N.wav"
+  },
+  "G4": {
+    "ff": "/samples/accordion/Acc-ord-G4-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-G4-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-G4-pp-N-N.wav"
+  },
+  "G5": {
+    "ff": "/samples/accordion/Acc-ord-G5-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-G5-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-G5-pp-N-N.wav"
+  },
+  "G6": {
+    "ff": "/samples/accordion/Acc-ord-G6-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-G6-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-G6-pp-N-N.wav"
+  },
+  "G7": {
+    "ff": "/samples/accordion/Acc-ord-G7-ff-N-N.wav",
+    "mf": "/samples/accordion/Acc-ord-G7-mf-N-N.wav",
+    "pp": "/samples/accordion/Acc-ord-G7-pp-N-N.wav"
+  }
+}
